@@ -1,2 +1,2 @@
-s=" ".isspace()
+s = " ".isspace()
 print(s)
